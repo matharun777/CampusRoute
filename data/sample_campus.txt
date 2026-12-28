@@ -6,9 +6,9 @@ MAP | Sample Campus | 940 | 640
 
 AREA | LAWN   | Botanical Garden | 40  | 80  | 150 | 110
 AREA | WATER  | Pond             | 62  | 208 | 84  | 44
-AREA | LAWN   | Central Lawn     | 462 | 425 | 66  | 70
-AREA | GROUND | Cricket Ground   | 556 | 392 | 104 | 82
-AREA | LAWN   | Hostel Garden    | 735 | 470 | 60  | 50
+AREA | LAWN   | Lawn             | 480 | 412 | 74  | 64
+AREA | GROUND | Cricket Ground   | 574 | 395 | 100 | 80
+AREA | LAWN   | Garden           | 752 | 462 | 62  | 48
 
 # buildings
 PLACE | Gate     | GATE  | Main Gate            | 50  | 545
@@ -25,7 +25,7 @@ PLACE | Facility | GRD   | Sports Pavilion      | 625 | 545
 PLACE | Facility | AUD   | Auditorium           | 430 | 595
 PLACE | Facility | BNK   | Bank and Post Office | 200 | 585
 PLACE | Facility | HLT   | Health Centre        | 50  | 415
-PLACE | Facility | GDN   | Garden Entrance      | 150 | 135
+PLACE | Facility | GDN   | Garden Entrance      | 200 | 140
 PLACE | Hostel   | HB1   | Boys Hostel          | 815 | 415
 PLACE | Hostel   | HG1   | Girls Hostel         | 885 | 200
 PLACE | Hostel   | HP1   | PG Hostel            | 800 | 565
