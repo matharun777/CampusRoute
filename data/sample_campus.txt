@@ -1,0 +1,112 @@
+# Sample campus for CampusRoute.
+# This is an invented layout, not a survey of a real campus. All sizes are in metres.
+# The format is explained in the README.
+
+MAP | Sample Campus | 940 | 640
+
+AREA | LAWN   | Botanical Garden | 40  | 80  | 150 | 110
+AREA | WATER  | Pond             | 62  | 208 | 84  | 44
+AREA | LAWN   | Central Lawn     | 462 | 425 | 66  | 70
+AREA | GROUND | Cricket Ground   | 556 | 392 | 104 | 82
+AREA | LAWN   | Hostel Garden    | 735 | 470 | 60  | 50
+
+# buildings
+PLACE | Gate     | GATE  | Main Gate            | 50  | 545
+PLACE | Gate     | GATE2 | East Gate            | 890 | 335
+PLACE | Facility | ADM   | Administration Block | 250 | 365
+PLACE | Facility | LIB   | Central Library      | 492 | 300
+PLACE | Academic | AB1   | Academic Block 1     | 325 | 285
+PLACE | Academic | AB2   | Academic Block 2     | 480 | 165
+PLACE | Academic | AB3   | Academic Block 3     | 310 | 90
+PLACE | Academic | WRK   | Workshop and Labs    | 610 | 40
+PLACE | Facility | CAN   | Main Canteen         | 705 | 195
+PLACE | Facility | GYM   | Gymnasium            | 875 | 65
+PLACE | Facility | GRD   | Sports Pavilion      | 625 | 545
+PLACE | Facility | AUD   | Auditorium           | 430 | 595
+PLACE | Facility | BNK   | Bank and Post Office | 200 | 585
+PLACE | Facility | HLT   | Health Centre        | 50  | 415
+PLACE | Facility | GDN   | Garden Entrance      | 150 | 135
+PLACE | Hostel   | HB1   | Boys Hostel          | 815 | 415
+PLACE | Hostel   | HG1   | Girls Hostel         | 885 | 200
+PLACE | Hostel   | HP1   | PG Hostel            | 800 | 565
+
+# junctions
+PLACE | Junction | J1  | Gate Circle        | 140 | 500
+PLACE | Junction | J2  | Admin Junction     | 270 | 440
+PLACE | Junction | J3  | Library Circle     | 420 | 390
+PLACE | Junction | J4  | Central Junction   | 560 | 350
+PLACE | Junction | J5  | Hostel Junction    | 700 | 330
+PLACE | Junction | J6  | East Corner        | 820 | 265
+PLACE | Junction | J7  | Academic Junction  | 400 | 250
+PLACE | Junction | J8  | North Corner       | 405 | 110
+PLACE | Junction | J9  | Workshop Corner    | 610 | 100
+PLACE | Junction | J10 | Canteen Junction   | 630 | 225
+PLACE | Junction | J11 | Stadium Corner     | 800 | 110
+PLACE | Junction | J12 | South Walk         | 320 | 555
+PLACE | Junction | J13 | Auditorium Corner  | 500 | 540
+PLACE | Junction | J14 | Ground Corner      | 690 | 485
+PLACE | Junction | J15 | West Corner        | 120 | 320
+PLACE | Junction | J16 | Garden Corner      | 230 | 200
+PLACE | Junction | J17 | Library Terrace    | 510 | 245
+PLACE | Junction | J18 | Admin Steps        | 290 | 325
+
+# main road
+PATH | GATE | J1  | ROAD
+PATH | J1   | J2  | ROAD
+PATH | J2   | J3  | ROAD
+PATH | J3   | J4  | ROAD
+PATH | J4   | J5  | ROAD
+PATH | J5   | J6  | ROAD
+PATH | J6   | GATE2 | ROAD
+
+# north road
+PATH | J3   | J7  | ROAD
+PATH | J7   | J8  | ROAD
+PATH | J8   | J9  | ROAD
+PATH | J9   | J11 | ROAD
+PATH | J11  | J6  | ROAD
+PATH | J9   | J10 | ROAD
+PATH | J10  | J4  | ROAD
+
+# west and south road
+PATH | J1   | J15 | ROAD
+PATH | J15  | J16 | ROAD
+PATH | J16  | J8  | ROAD
+PATH | J12  | J13 | ROAD
+PATH | J13  | J14 | ROAD
+PATH | J14  | J5  | ROAD
+
+# walkways
+PATH | J16  | J7  | WALKWAY
+PATH | J7   | J17 | WALKWAY
+PATH | J17  | J10 | WALKWAY
+PATH | J1   | J12 | WALKWAY
+PATH | J2   | J12 | WALKWAY
+PATH | J3   | J13 | WALKWAY
+PATH | ADM  | J2  | WALKWAY
+PATH | ADM  | J18 | WALKWAY
+PATH | LIB  | J3  | WALKWAY
+PATH | LIB  | J4  | WALKWAY
+PATH | AB1  | J7  | WALKWAY
+PATH | AB2  | J8  | WALKWAY
+PATH | AB2  | J17 | WALKWAY
+PATH | AB3  | J8  | WALKWAY
+PATH | WRK  | J9  | WALKWAY
+PATH | CAN  | J10 | WALKWAY
+PATH | GYM  | J11 | WALKWAY
+PATH | GRD  | J13 | WALKWAY
+PATH | GRD  | J14 | WALKWAY
+PATH | AUD  | J13 | WALKWAY
+PATH | BNK  | J1  | WALKWAY
+PATH | BNK  | J12 | WALKWAY
+PATH | HLT  | J1  | WALKWAY
+PATH | HLT  | J15 | WALKWAY
+PATH | GDN  | J16 | WALKWAY
+PATH | HB1  | J5  | WALKWAY
+PATH | HB1  | J14 | WALKWAY
+PATH | HG1  | J6  | WALKWAY
+PATH | HP1  | J14 | WALKWAY
+
+# stairs
+PATH | J18  | AB1 | STAIRS
+PATH | J17  | LIB | STAIRS
